@@ -1,0 +1,211 @@
+year,province,rent,highlight
+2005,austria,351.729,Other Provinces
+2005,burgenland,326.247,Other Provinces
+2005,carinthia,319.022,Other Provinces
+2005,lower_austria,327.491,Other Provinces
+2005,upper_austria,335.974,Other Provinces
+2005,salzburg,385.585,Other Provinces
+2005,styria,337.24,Other Provinces
+2005,tyrol,390.819,Other Provinces
+2005,vorarlberg,429.191,Other Provinces
+2005,vienna,355.517,Vienna
+2006,austria,359.267,Other Provinces
+2006,burgenland,313.199,Other Provinces
+2006,carinthia,315.465,Other Provinces
+2006,lower_austria,337.205,Other Provinces
+2006,upper_austria,344.072,Other Provinces
+2006,salzburg,407.668,Other Provinces
+2006,styria,340.532,Other Provinces
+2006,tyrol,401.784,Other Provinces
+2006,vorarlberg,454.266,Other Provinces
+2006,vienna,362.12,Vienna
+2007,austria,367.041,Other Provinces
+2007,burgenland,311.176,Other Provinces
+2007,carinthia,323.203,Other Provinces
+2007,lower_austria,340.487,Other Provinces
+2007,upper_austria,345.534,Other Provinces
+2007,salzburg,426.416,Other Provinces
+2007,styria,342.264,Other Provinces
+2007,tyrol,403.015,Other Provinces
+2007,vorarlberg,463.926,Other Provinces
+2007,vienna,374.314,Vienna
+2008,austria,378.39,Other Provinces
+2008,burgenland,337.151,Other Provinces
+2008,carinthia,331.928,Other Provinces
+2008,lower_austria,347.522,Other Provinces
+2008,upper_austria,358.376,Other Provinces
+2008,salzburg,434.118,Other Provinces
+2008,styria,357.309,Other Provinces
+2008,tyrol,416.306,Other Provinces
+2008,vorarlberg,461.209,Other Provinces
+2008,vienna,387.099,Vienna
+2009,austria,393.257,Other Provinces
+2009,burgenland,352.215,Other Provinces
+2009,carinthia,339.822,Other Provinces
+2009,lower_austria,360.744,Other Provinces
+2009,upper_austria,379.539,Other Provinces
+2009,salzburg,451.595,Other Provinces
+2009,styria,369.077,Other Provinces
+2009,tyrol,437.339,Other Provinces
+2009,vorarlberg,469.933,Other Provinces
+2009,vienna,401.624,Vienna
+2010,austria,405.069,Other Provinces
+2010,burgenland,351.744,Other Provinces
+2010,carinthia,342.205,Other Provinces
+2010,lower_austria,384.125,Other Provinces
+2010,upper_austria,382.651,Other Provinces
+2010,salzburg,450.591,Other Provinces
+2010,styria,374.564,Other Provinces
+2010,tyrol,433.2,Other Provinces
+2010,vorarlberg,475.256,Other Provinces
+2010,vienna,420.642,Vienna
+2011,austria,419.479,Other Provinces
+2011,burgenland,371.95,Other Provinces
+2011,carinthia,363.111,Other Provinces
+2011,lower_austria,399.224,Other Provinces
+2011,upper_austria,396.066,Other Provinces
+2011,salzburg,459.328,Other Provinces
+2011,styria,372.524,Other Provinces
+2011,tyrol,446.857,Other Provinces
+2011,vorarlberg,492.669,Other Provinces
+2011,vienna,439.496,Vienna
+2012,austria,435.364,Other Provinces
+2012,burgenland,381.769,Other Provinces
+2012,carinthia,369.99,Other Provinces
+2012,lower_austria,403.02,Other Provinces
+2012,upper_austria,409.484,Other Provinces
+2012,salzburg,481.012,Other Provinces
+2012,styria,389.613,Other Provinces
+2012,tyrol,462.449,Other Provinces
+2012,vorarlberg,512.448,Other Provinces
+2012,vienna,457.929,Vienna
+2013,austria,449.31,Other Provinces
+2013,burgenland,384.723,Other Provinces
+2013,carinthia,373.503,Other Provinces
+2013,lower_austria,418.893,Other Provinces
+2013,upper_austria,424.885,Other Provinces
+2013,salzburg,501.673,Other Provinces
+2013,styria,411.017,Other Provinces
+2013,tyrol,485.452,Other Provinces
+2013,vorarlberg,526.376,Other Provinces
+2013,vienna,468.502,Vienna
+2014,austria,465.268,Other Provinces
+2014,burgenland,401.711,Other Provinces
+2014,carinthia,377.408,Other Provinces
+2014,lower_austria,443.289,Other Provinces
+2014,upper_austria,438.784,Other Provinces
+2014,salzburg,526.594,Other Provinces
+2014,styria,422.239,Other Provinces
+2014,tyrol,499.102,Other Provinces
+2014,vorarlberg,540.102,Other Provinces
+2014,vienna,484.002,Vienna
+2015,austria,474.581,Other Provinces
+2015,burgenland,415.28,Other Provinces
+2015,carinthia,386.076,Other Provinces
+2015,lower_austria,460.139,Other Provinces
+2015,upper_austria,451.456,Other Provinces
+2015,salzburg,549.477,Other Provinces
+2015,styria,427.648,Other Provinces
+2015,tyrol,512.914,Other Provinces
+2015,vorarlberg,564.942,Other Provinces
+2015,vienna,487.42,Vienna
+2016,austria,488.45,Other Provinces
+2016,burgenland,424.012,Other Provinces
+2016,carinthia,398.959,Other Provinces
+2016,lower_austria,469.982,Other Provinces
+2016,upper_austria,470.533,Other Provinces
+2016,salzburg,562.162,Other Provinces
+2016,styria,435.475,Other Provinces
+2016,tyrol,540.017,Other Provinces
+2016,vorarlberg,561.077,Other Provinces
+2016,vienna,503.107,Vienna
+2017,austria,505.888,Other Provinces
+2017,burgenland,444.043,Other Provinces
+2017,carinthia,410.941,Other Provinces
+2017,lower_austria,474.15,Other Provinces
+2017,upper_austria,482.263,Other Provinces
+2017,salzburg,573.176,Other Provinces
+2017,styria,462.081,Other Provinces
+2017,tyrol,560.542,Other Provinces
+2017,vorarlberg,594.07,Other Provinces
+2017,vienna,523.92,Vienna
+2018,austria,517.601,Other Provinces
+2018,burgenland,455.723,Other Provinces
+2018,carinthia,421.732,Other Provinces
+2018,lower_austria,485.924,Other Provinces
+2018,upper_austria,490.718,Other Provinces
+2018,salzburg,579.154,Other Provinces
+2018,styria,465.357,Other Provinces
+2018,tyrol,577.846,Other Provinces
+2018,vorarlberg,613.081,Other Provinces
+2018,vienna,537.786,Vienna
+2019,austria,534.588,Other Provinces
+2019,burgenland,467.504,Other Provinces
+2019,carinthia,433.856,Other Provinces
+2019,lower_austria,508.922,Other Provinces
+2019,upper_austria,506.633,Other Provinces
+2019,salzburg,594.961,Other Provinces
+2019,styria,486.556,Other Provinces
+2019,tyrol,579.68,Other Provinces
+2019,vorarlberg,633.654,Other Provinces
+2019,vienna,554.57,Vienna
+2020,austria,551.592,Other Provinces
+2020,burgenland,486.378,Other Provinces
+2020,carinthia,441.734,Other Provinces
+2020,lower_austria,531.583,Other Provinces
+2020,upper_austria,516.699,Other Provinces
+2020,salzburg,617.272,Other Provinces
+2020,styria,487.926,Other Provinces
+2020,tyrol,619.045,Other Provinces
+2020,vorarlberg,637.786,Other Provinces
+2020,vienna,575.589,Vienna
+2021,austria,553.365,Other Provinces
+2021,burgenland,487.86,Other Provinces
+2021,carinthia,440.126,Other Provinces
+2021,lower_austria,518.011,Other Provinces
+2021,upper_austria,518.108,Other Provinces
+2021,salzburg,626.482,Other Provinces
+2021,styria,496.711,Other Provinces
+2021,tyrol,634.497,Other Provinces
+2021,vorarlberg,661.804,Other Provinces
+2021,vienna,575.169,Vienna
+2022,austria,582.006,Other Provinces
+2022,burgenland,504.035,Other Provinces
+2022,carinthia,466.459,Other Provinces
+2022,lower_austria,554.502,Other Provinces
+2022,upper_austria,538.26,Other Provinces
+2022,salzburg,641.413,Other Provinces
+2022,styria,522.919,Other Provinces
+2022,tyrol,668.962,Other Provinces
+2022,vorarlberg,686.544,Other Provinces
+2022,vienna,606.673,Vienna
+2023,austria,625.279,Other Provinces
+2023,burgenland,541.538,Other Provinces
+2023,carinthia,497.669,Other Provinces
+2023,lower_austria,597.333,Other Provinces
+2023,upper_austria,580.711,Other Provinces
+2023,salzburg,713.347,Other Provinces
+2023,styria,570.534,Other Provinces
+2023,tyrol,709.558,Other Provinces
+2023,vorarlberg,717.402,Other Provinces
+2023,vienna,649.764,Vienna
+2024,austria,653.592,Other Provinces
+2024,burgenland,571.694,Other Provinces
+2024,carinthia,527.648,Other Provinces
+2024,lower_austria,635.137,Other Provinces
+2024,upper_austria,610.095,Other Provinces
+2024,salzburg,770.024,Other Provinces
+2024,styria,593.343,Other Provinces
+2024,tyrol,768.749,Other Provinces
+2024,vorarlberg,755.267,Other Provinces
+2024,vienna,665.415,Vienna
+2025,austria,674.568,Other Provinces
+2025,burgenland,593.886,Other Provinces
+2025,carinthia,542.635,Other Provinces
+2025,lower_austria,641.103,Other Provinces
+2025,upper_austria,624.225,Other Provinces
+2025,salzburg,781.361,Other Provinces
+2025,styria,624.623,Other Provinces
+2025,tyrol,778.01,Other Provinces
+2025,vorarlberg,786.351,Other Provinces
+2025,vienna,694.345,Vienna
